@@ -1,0 +1,31 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #ffd6e0; /* Rosa pastello */
+    font-family: system-ui, -apple-system, sans-serif;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+video {
+    height: 60vh;
+    width: auto;
+    max-width: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: contain;
+    border-radius: 14px;
+    background-color: #000;
+}
+
+.title {
+    margin-top: 12px;
+    font-weight: 600;
+    color: #7a3b4e;
+    font-size: 1rem;
+}
