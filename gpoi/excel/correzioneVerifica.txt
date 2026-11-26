@@ -1,0 +1,13 @@
+sommerso
+costi fissi
+costi variabili
+costi = costi fissi + costi variabili * q
+
+costi che dipendono dalle quantità prodotte
+F(t) --> costi in funzione del tempo --> costo fisso
+
+Tempo --> tasso di interesse 2% annuo --> da dividere per il periodo --> NON è corretto perchè
+non tiene conto del tasso attualizzato --> sovrastima
+
+tasso effettivo: (1 + 2%) ^ 1/4
+

@@ -1,0 +1,34 @@
+SELECT quadri.TitoloQuadro, quadri.CodiceArtista, quadri.AnnoEsecuzione, quadri.Altezza*quadri.Larghezza as area
+FROM QUADRI
+ORDER BY QUADRI.TitoloQuadro desc;
+
+select artisti.CodiceArtista, artisti.Nome
+from artisti
+where artisti.nome like '%leonardo%';
+
+select *
+from quadri
+where quadri.CodiceArtista = 'A110';
+
+select distinct quadri.Tecnica
+from quadri
+order by quadri.tecnica
+
+select * from artisti
+WHERE artisti.AnnoNascita >= 1400 and artisti.AnnoMorte <= 1499 or artisti.AnnoMorte <= 1499;
+
+select artisti.Nome, artisti.AnnoNascita from artisti 
+where artisti.nome like "%francesco%";
+
+select * from musei
+where musei.Citta == "Parigi";
+
+select * from quadri
+where quadri.CodiceMuseo = (SELECT musei.CodiceMuseo from musei 
+							where musei.Nome like "%Prado%");
+							
+SELECT * from quadri 
+where quadri.Tecnica = "Spennellate";
+
+SELECT * from quadri 
+where quadri.AnnoEsecuzione = 1477;

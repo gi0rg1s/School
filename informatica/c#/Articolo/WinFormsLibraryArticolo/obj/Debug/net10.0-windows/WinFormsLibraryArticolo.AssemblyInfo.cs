@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WinFormsLibraryArticolo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bf36cbcfbef80738efd923a9f3a6b73c98e2f38a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c9ae05bcde0099ddb23dfc7622adf88ac6b5e96")]
 [assembly: System.Reflection.AssemblyProductAttribute("WinFormsLibraryArticolo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WinFormsLibraryArticolo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
