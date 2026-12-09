@@ -37,10 +37,13 @@ function requestHandler(req, res) {
             return res.end('File video non trovato sul server');
         }
 
-        const start = Number(range.replace("bytes=", "").split("-")[0]);
-        const target = start + CHUNK_SIZE;
-        const diff = ((target - (videoSize - 1)) ** 2) ** 0.5;
-        const end = ((target + (videoSize - 1) - diff) / 2) | 0;
+        // Sostituisci il calcolo di start ed end con questo:
+        const parts = range.replace(/bytes=/, "").split("-");
+        const start = parseInt(parts[0], 10);
+        const end = parts[1] 
+            ? parseInt(parts[1], 10) 
+            : Math.min(start + CHUNK_SIZE, videoSize - 1);
+
         const contentLength = end - start + 1;
 
         res.writeHead(206, {
