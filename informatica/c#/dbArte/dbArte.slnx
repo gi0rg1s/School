@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="dbArte/dbArte.csproj" />
+  <Project Path="WinFormsLibraryDBarte/WinFormsLibraryDBarte.csproj" />
+</Solution>

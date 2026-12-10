@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sfolloni1\\Desktop\\School\\informatica\\c#\\dbArte\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2EE08F6-01C4-4A31-8E93-AE08957FE420}|WinFormsLibraryDBarte\\WinFormsLibraryDBarte.csproj|c:\\users\\sfolloni1\\desktop\\school\\informatica\\c#\\dbarte\\winformslibrarydbarte\\artedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2EE08F6-01C4-4A31-8E93-AE08957FE420}|WinFormsLibraryDBarte\\WinFormsLibraryDBarte.csproj|solutionrelative:winformslibrarydbarte\\artedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C360CF4-8801-42EB-A011-7CF0DC37B6DE}|dbArte\\dbArte.csproj|c:\\users\\sfolloni1\\desktop\\school\\informatica\\c#\\dbarte\\dbarte\\arte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C360CF4-8801-42EB-A011-7CF0DC37B6DE}|dbArte\\dbArte.csproj|solutionrelative:dbarte\\arte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C360CF4-8801-42EB-A011-7CF0DC37B6DE}|dbArte\\dbArte.csproj|c:\\users\\sfolloni1\\desktop\\school\\informatica\\c#\\dbarte\\dbarte\\arte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5C360CF4-8801-42EB-A011-7CF0DC37B6DE}|dbArte\\dbArte.csproj|solutionrelative:dbarte\\arte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Arte.cs [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\sfolloni1\\Desktop\\School\\informatica\\c#\\dbArte\\dbArte\\Arte.cs",
+              "RelativeDocumentMoniker": "dbArte\\Arte.cs",
+              "ToolTip": "C:\\Users\\sfolloni1\\Desktop\\School\\informatica\\c#\\dbArte\\dbArte\\Arte.cs [Progettazione]",
+              "RelativeToolTip": "dbArte\\Arte.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:15:12.731Z",
+              "EditorCaption": " [Progettazione]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Arte.cs",
+              "DocumentMoniker": "C:\\Users\\sfolloni1\\Desktop\\School\\informatica\\c#\\dbArte\\dbArte\\Arte.cs",
+              "RelativeDocumentMoniker": "dbArte\\Arte.cs",
+              "ToolTip": "C:\\Users\\sfolloni1\\Desktop\\School\\informatica\\c#\\dbArte\\dbArte\\Arte.cs",
+              "RelativeToolTip": "dbArte\\Arte.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIA2wBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:31:28.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ArteDB.cs",
+              "DocumentMoniker": "C:\\Users\\sfolloni1\\Desktop\\School\\informatica\\c#\\dbArte\\WinFormsLibraryDBarte\\ArteDB.cs",
+              "RelativeDocumentMoniker": "WinFormsLibraryDBarte\\ArteDB.cs",
+              "ToolTip": "C:\\Users\\sfolloni1\\Desktop\\School\\informatica\\c#\\dbArte\\WinFormsLibraryDBarte\\ArteDB.cs",
+              "RelativeToolTip": "WinFormsLibraryDBarte\\ArteDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:25:41.486Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
