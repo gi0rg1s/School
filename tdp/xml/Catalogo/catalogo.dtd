@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!ELEMENT catalogo (libro*)>
+<!ELEMENT libro (titolo, autore, annoPubblicazione, editore, genere?, copieDisponibili)>
+<!ATTLIST libro isbn ID #REQUIRED>
+<!ELEMENT titolo (#PCDATA)>
+<!ELEMENT autore (#PCDATA)>
+<!ATTLIST autore nazionalita CDATA #IMPLIED>
+<!-- Anno: testo, idealmente di 4 cifre (la DTD non può imporlo) -->
+<!ELEMENT annoPubblicazione (#PCDATA)>
+<!ELEMENT editore (#PCDATA)>
+<!ELEMENT genere (#PCDATA)>
+<!-- Numero intero (la DTD non può imporlo) -->
+<!ELEMENT copieDisponibili (#PCDATA)>
