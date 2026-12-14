@@ -4,5 +4,8 @@
     <Compile Update="Arte.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="FormQuadri.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

@@ -11,17 +11,41 @@ namespace dbArte
 
         private void Arte_Load(object sender, EventArgs e)
         {
-            ArteDB arte = new ArteDB();
+            ArteDB arte = new ArteDB(properties.Settings.Default.stringaConnessione);
             dataGridViewArtisti.DataSource = arte.GetArtisti();
+            comboBoxArtisti.DataSource = arte.GetArtisti();
+            comboBoxArtisti.DisplayMember = "Nome";
+            comboBoxArtisti.ValueMember = "CodiceArtista";
+            comboBoxArtisti.SelectedIndexChanged += comboBoxArtisti_SelectedIndexChanged;
+
+            comboBoxTecniche.DataSource = arte.GetTecniche();
+            comboBoxTecniche.DisplayMember = "Tecnica";
+            comboBoxTecniche.ValueMember = "Tecnica";
+            comboBoxTecniche.SelectedIndexChanged += comboBoxTecniche_SelectedIndexChanged;
+
         }
 
         private void dataGridViewArtisti_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
             DataTable dt = dataGridViewArtisti.DataSource as DataTable;
             String cod = dt.Rows[e.RowIndex]["CodiceArtista"].ToString();
+            FormQuadri form = new FormQuadri(cod);
+            form.Show();
+        }
 
-            ArteDB arte = new ArteDB();
-            dataGridViewQuadri.DataSource = arte.GetQuadri(cod);
+        private void comboBoxArtisti_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            MessageBox.Show(comboBoxArtisti.SelectedValue.ToString());
+        }
+
+        private void comboBoxTecniche_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            MessageBox.Show(comboBoxTecniche.SelectedValue.ToString());
+        }
+
+        private void buttonClose_Click(object sender, EventArgs e)
+        {
+            Close();
         }
     }
 }

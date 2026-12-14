@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WinFormsLibraryDBarte")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bdd051ab5e912ab4182b12be63739eb18ba42d32")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+063cb8a192fe4bd8394e2fb1642ffa177c12f99d")]
 [assembly: System.Reflection.AssemblyProductAttribute("WinFormsLibraryDBarte")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WinFormsLibraryDBarte")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

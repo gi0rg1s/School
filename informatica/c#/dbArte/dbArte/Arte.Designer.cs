@@ -29,48 +29,99 @@
         private void InitializeComponent()
         {
             dataGridViewArtisti = new DataGridView();
-            dataGridViewQuadri = new DataGridView();
+            comboBoxArtisti = new ComboBox();
+            comboBoxTecniche = new ComboBox();
+            panelTop = new Panel();
+            buttonClose = new Button();
+            panelCentro = new Panel();
             ((System.ComponentModel.ISupportInitialize)dataGridViewArtisti).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridViewQuadri).BeginInit();
+            panelTop.SuspendLayout();
+            panelCentro.SuspendLayout();
             SuspendLayout();
             // 
             // dataGridViewArtisti
             // 
             dataGridViewArtisti.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewArtisti.Location = new Point(24, 26);
+            dataGridViewArtisti.Dock = DockStyle.Fill;
+            dataGridViewArtisti.Location = new Point(0, 0);
             dataGridViewArtisti.Name = "dataGridViewArtisti";
             dataGridViewArtisti.RowHeadersWidth = 51;
-            dataGridViewArtisti.Size = new Size(709, 246);
+            dataGridViewArtisti.Size = new Size(1055, 421);
             dataGridViewArtisti.TabIndex = 0;
             dataGridViewArtisti.CellContentClick += dataGridViewArtisti_CellContentClick;
             // 
-            // dataGridViewQuadri
+            // comboBoxArtisti
             // 
-            dataGridViewQuadri.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewQuadri.Location = new Point(24, 298);
-            dataGridViewQuadri.Name = "dataGridViewQuadri";
-            dataGridViewQuadri.RowHeadersWidth = 51;
-            dataGridViewQuadri.Size = new Size(709, 113);
-            dataGridViewQuadri.TabIndex = 1;
+            comboBoxArtisti.FormattingEnabled = true;
+            comboBoxArtisti.Location = new Point(605, 12);
+            comboBoxArtisti.Name = "comboBoxArtisti";
+            comboBoxArtisti.Size = new Size(197, 28);
+            comboBoxArtisti.TabIndex = 2;
+            // 
+            // comboBoxTecniche
+            // 
+            comboBoxTecniche.FormattingEnabled = true;
+            comboBoxTecniche.Location = new Point(846, 12);
+            comboBoxTecniche.Name = "comboBoxTecniche";
+            comboBoxTecniche.Size = new Size(197, 28);
+            comboBoxTecniche.TabIndex = 3;
+            // 
+            // panelTop
+            // 
+            panelTop.Controls.Add(buttonClose);
+            panelTop.Controls.Add(comboBoxArtisti);
+            panelTop.Controls.Add(comboBoxTecniche);
+            panelTop.Dock = DockStyle.Top;
+            panelTop.Location = new Point(0, 0);
+            panelTop.Name = "panelTop";
+            panelTop.Size = new Size(1055, 64);
+            panelTop.TabIndex = 4;
+            // 
+            // buttonClose
+            // 
+            buttonClose.BackColor = Color.FromArgb(255, 192, 255);
+            buttonClose.ForeColor = Color.MediumVioletRed;
+            buttonClose.Location = new Point(51, 12);
+            buttonClose.Name = "buttonClose";
+            buttonClose.Size = new Size(183, 28);
+            buttonClose.TabIndex = 4;
+            buttonClose.Text = "Chiudi";
+            buttonClose.UseVisualStyleBackColor = false;
+            buttonClose.Click += buttonClose_Click;
+            // 
+            // panelCentro
+            // 
+            panelCentro.Controls.Add(dataGridViewArtisti);
+            panelCentro.Dock = DockStyle.Fill;
+            panelCentro.Location = new Point(0, 64);
+            panelCentro.Name = "panelCentro";
+            panelCentro.Size = new Size(1055, 421);
+            panelCentro.TabIndex = 5;
             // 
             // Arte
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
-            Controls.Add(dataGridViewQuadri);
-            Controls.Add(dataGridViewArtisti);
+            ClientSize = new Size(1055, 485);
+            Controls.Add(panelCentro);
+            Controls.Add(panelTop);
             Name = "Arte";
             Text = "Arte";
+            WindowState = FormWindowState.Maximized;
             Load += Arte_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridViewArtisti).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridViewQuadri).EndInit();
+            panelTop.ResumeLayout(false);
+            panelCentro.ResumeLayout(false);
             ResumeLayout(false);
         }
 
         #endregion
 
         private DataGridView dataGridViewArtisti;
-        private DataGridView dataGridViewQuadri;
+        private ComboBox comboBoxArtisti;
+        private ComboBox comboBoxTecniche;
+        private Panel panelTop;
+        private Button buttonClose;
+        private Panel panelCentro;
     }
 }
