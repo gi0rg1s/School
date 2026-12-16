@@ -32,8 +32,10 @@
             comboBoxArtisti = new ComboBox();
             comboBoxTecniche = new ComboBox();
             panelTop = new Panel();
+            buttonMusei = new Button();
             buttonClose = new Button();
             panelCentro = new Panel();
+            buttonVarie = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridViewArtisti).BeginInit();
             panelTop.SuspendLayout();
             panelCentro.SuspendLayout();
@@ -68,6 +70,8 @@
             // 
             // panelTop
             // 
+            panelTop.Controls.Add(buttonVarie);
+            panelTop.Controls.Add(buttonMusei);
             panelTop.Controls.Add(buttonClose);
             panelTop.Controls.Add(comboBoxArtisti);
             panelTop.Controls.Add(comboBoxTecniche);
@@ -77,13 +81,25 @@
             panelTop.Size = new Size(1055, 64);
             panelTop.TabIndex = 4;
             // 
+            // buttonMusei
+            // 
+            buttonMusei.BackColor = Color.FromArgb(192, 192, 255);
+            buttonMusei.ForeColor = Color.Indigo;
+            buttonMusei.Location = new Point(137, 12);
+            buttonMusei.Name = "buttonMusei";
+            buttonMusei.Size = new Size(113, 28);
+            buttonMusei.TabIndex = 5;
+            buttonMusei.Text = "Mostra musei";
+            buttonMusei.UseVisualStyleBackColor = false;
+            buttonMusei.Click += buttonMusei_Click;
+            // 
             // buttonClose
             // 
             buttonClose.BackColor = Color.FromArgb(255, 192, 255);
             buttonClose.ForeColor = Color.MediumVioletRed;
-            buttonClose.Location = new Point(51, 12);
+            buttonClose.Location = new Point(21, 12);
             buttonClose.Name = "buttonClose";
-            buttonClose.Size = new Size(183, 28);
+            buttonClose.Size = new Size(82, 28);
             buttonClose.TabIndex = 4;
             buttonClose.Text = "Chiudi";
             buttonClose.UseVisualStyleBackColor = false;
@@ -97,6 +113,18 @@
             panelCentro.Name = "panelCentro";
             panelCentro.Size = new Size(1055, 421);
             panelCentro.TabIndex = 5;
+            // 
+            // buttonVarie
+            // 
+            buttonVarie.BackColor = Color.FromArgb(192, 192, 255);
+            buttonVarie.ForeColor = Color.Indigo;
+            buttonVarie.Location = new Point(276, 12);
+            buttonVarie.Name = "buttonVarie";
+            buttonVarie.Size = new Size(113, 28);
+            buttonVarie.TabIndex = 6;
+            buttonVarie.Text = "Mostra varie";
+            buttonVarie.UseVisualStyleBackColor = false;
+            buttonVarie.Click += buttonVarie_Click;
             // 
             // Arte
             // 
@@ -123,5 +151,7 @@
         private Panel panelTop;
         private Button buttonClose;
         private Panel panelCentro;
+        private Button buttonMusei;
+        private Button buttonVarie;
     }
 }

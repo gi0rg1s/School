@@ -4,7 +4,13 @@
     <Compile Update="Arte.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="FormMusei.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="FormQuadri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormVarie.cs">
       <SubType>Form</SubType>
     </Compile>
   </ItemGroup>

@@ -47,5 +47,17 @@ namespace dbArte
         {
             Close();
         }
+
+        private void buttonMusei_Click(object sender, EventArgs e)
+        {
+            FormMusei musei = new FormMusei();
+            musei.ShowDialog();
+        }
+
+        private void buttonVarie_Click(object sender, EventArgs e)
+        {
+            FormVarie varie = new FormVarie();
+            varie.ShowDialog();
+        }
     }
 }

@@ -1,0 +1,49 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Text;
+using System.Windows.Forms;
+using WinFormsLibraryDBarte;
+
+namespace dbArte
+{
+    public partial class FormVarie : Form
+    {
+        ArteDB arte = new ArteDB(properties.Settings.Default.stringaConnessione);
+        public FormVarie()
+        {
+            InitializeComponent();
+
+            comboBoxMusei.DataSource = arte.GetCity();
+            comboBoxMusei.DisplayMember = "Citta";
+            comboBoxMusei.ValueMember = "CodiceMuseo";
+        }
+
+        private void buttonArtistaAnno_Click(object sender, EventArgs e)
+        {
+            dataGridViewVarie.DataSource = arte.GetArtistiVissuti(int.Parse(numericUpDownAnno1.Value), numericUpDownAnno2.Value)
+        }
+
+        private void buttonArtistaNome_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void buttonMuseiCitta_Click(object sender, EventArgs e)
+        {
+            dataGridViewVarie.DataSource = arte.GetMuseiCitta(comboBoxMusei.SelectedValue?.ToString() ?? string.Empty);
+        }
+
+        private void buttonQuadriTecnica_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void buttonQuadriAnno_Click(object sender, EventArgs e)
+        {
+            
+        }
+    }
+}
